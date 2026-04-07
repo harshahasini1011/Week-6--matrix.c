@@ -1,1 +1,14 @@
-# Week-6--matrix.c
+#include <stdio.h>
+int main() {
+printf("25331a05c7\n");
+int a[2][2], i, j;
+for(i = 0; i < 2; i++)
+for(j = 0; j < 2; j++)
+scanf("%d", &a[i][j]);
+for(i = 0; i < 2; i++) {
+for(j = 0; j < 2; j++)
+printf("%d ", a[i][j]);
+printf("\n");
+}
+return 0;
+}
